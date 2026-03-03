@@ -1,0 +1,2 @@
+[console_scripts]
+incrementalflow = incrementalflow.cli:main

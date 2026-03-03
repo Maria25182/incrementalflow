@@ -1,0 +1,13 @@
+LICENSE
+README.md
+setup.py
+src/incrementalflow/__init__.py
+src/incrementalflow/loader.py
+src/incrementalflow/validators.py
+src/incrementalflow/watermark.py
+src/incrementalflow.egg-info/PKG-INFO
+src/incrementalflow.egg-info/SOURCES.txt
+src/incrementalflow.egg-info/dependency_links.txt
+src/incrementalflow.egg-info/entry_points.txt
+src/incrementalflow.egg-info/requires.txt
+src/incrementalflow.egg-info/top_level.txt
